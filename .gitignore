@@ -1,0 +1,5 @@
+# Compiled build output (dev build dir; see AGENTS.md)
+out/
+
+# Release jar produced by compile.sh
+autodoc-v*.jar
